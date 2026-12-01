@@ -6,7 +6,7 @@
 
 *Testnet first. No hype.*
 
-[![Website](https://img.shields.io/badge/site-jayraidxyz.github.io-4F5BFF?style=for-the-badge)](https://jayraidxyz.github.io/jayraidxyz)
+[![Website](https://img.shields.io/badge/site-jayraidxyz.github.io-4F5BFF?style=for-the-badge)](https://jayraidxyz.ai.studio)
 [![YouTube](https://img.shields.io/badge/YouTube-jayraidxyz-38DCFF?style=for-the-badge&logo=youtube&logoColor=0B0E14)](https://youtube.com/@jayraidxyz)
 [![Next.js](https://img.shields.io/badge/Next.js-15-0B0E14?style=for-the-badge&logo=nextdotjs)](https://nextjs.org)
 
@@ -16,7 +16,7 @@
 
 ## 👋 Hey, I'm Jay
 
-I'm a self-taught full-stack developer building web apps with **Next.js** and mobile apps with **React Native**. I'm the founder of **[PayHold](https://payhold.vercel.app)**, and I share what I learn about **Web3 x Dev** as I go: carousels, illustrations and videos, all under the *building in public* banner.
+I'm a self-taught full-stack developer building web apps with **Next.js** and mobile apps with **React Native**. I'm the founder of **[PayHold](https://payholdmvp.vercel.app)**, and I share what I learn about **Web3 x Dev** as I go: carousels, illustrations and videos, all under the *building in public* banner.
 
 No gurus, no moon talk. I try things on testnets, break them, and write down what actually happened.
 
@@ -83,7 +83,7 @@ public/         static assets
 
 - 🎥 YouTube: [@jayraidxyz](https://youtube.com/@jayraidxyz)
 - 🐦 X / Twitter: [@jayraidxyz](https://x.com/jayraidxyz)
-- 🌐 Site: [jayraidxyz.github.io/jayraidxyz](https://jayraidxyz.github.io/jayraidxyz)
+- 🌐 Site: [jayraidxyz.github.io/jayraidxyz](https://jayraidxyz.ai.studio)
 
 ---
 
